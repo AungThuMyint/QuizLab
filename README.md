@@ -4,13 +4,7 @@
 Create or import your own question banks, take timed mock exams, practise in
 training mode, and review detailed results — everything runs on your device.
 
-🚀 **Current version: v0.1.2**
-
----
-
-## 📥 Download
-
-### 🪟 Windows (x64)
+### 📦 Windows (x64)
 
 | Build | Download |
 | --- | --- |
@@ -23,20 +17,6 @@ training mode, and review detailed results — everything runs on your device.
 | Build | Download |
 | --- | --- |
 | 📱 Universal APK (Android 7.0+) | [QuizLab_0.1.2.apk](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2.apk) |
-
-> 📲 On Android, allow installing apps from unknown sources for your browser or
-> file manager, then open the APK to install.
->
-> ⚠️ **Upgrading from v0.1.0:** v0.1.1 and later are signed with a new Android key,
-> so uninstall the old app first, then install the latest version. Export a backup
-> of your exams before uninstalling and import it again afterwards.
-> Upgrading from v0.1.1 or later? Just install over the existing app — no uninstall needed.
-
-### 🌐 Web
-
-Use QuizLab instantly in the browser: **https://quizlab.syscloudmyanmar.com**
-
----
 
 ## ✨ Features & Capabilities
 
@@ -85,34 +65,10 @@ Use QuizLab instantly in the browser: **https://quizlab.syscloudmyanmar.com**
 - Light, dark and system themes
 - Keyboard shortcuts on desktop (Alt+1…5 for navigation, Ctrl/Cmd+K to create)
 
----
-
 ## 📱 Platform support
 
 | Platform | Requirements |
 | --- | --- |
-| 🪟 Windows | Windows 10/11, 64-bit |
+| 📦 Windows | Windows 10/11, 64-bit |
 | 🤖 Android | Android 7.0 (API 24) or newer |
 | 🌐 Web | Any modern browser (Chrome, Edge, Firefox, Safari) |
-
----
-
-## 🗓️ Version history
-
-### 🆕 v0.1.2
-- Renamed the “New Exam” button to “Create Exam” on the Exams page
-
-### 🛠️ v0.1.1
-- Removed duplicate “Create Exam / Import” buttons from the empty Exams page
-
-### 🎉 v0.1.0
-- First public release for Windows, Android and web
-- Exam creation, JSON import/export, exam and training modes
-- Offline text-to-speech, results review and session history
-- Light, dark and system themes
-
----
-
-## 📄 License
-
-[MIT](LICENSE)
