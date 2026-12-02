@@ -14,15 +14,15 @@ training mode, and review detailed results — everything runs on your device.
 
 | Build | Download |
 | --- | --- |
-| Installer (recommended) | [QuizLab_0.1.2_x64-setup.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.2_x64-setup.exe) |
-| MSI package | [QuizLab_0.1.2_x64_en-US.msi](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.2_x64_en-US.msi) |
-| Portable (no install) | [QuizLab_0.1.2_x64_portable.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.2_x64_portable.exe) |
+| Installer (recommended) | [QuizLab_0.1.2_x64-setup.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64-setup.exe) |
+| MSI package | [QuizLab_0.1.2_x64_en-US.msi](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64_en-US.msi) |
+| Portable (no install) | [QuizLab_0.1.2_x64_portable.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64_portable.exe) |
 
 ### Android
 
 | Build | Download |
 | --- | --- |
-| Universal APK (Android 7.0+) | [QuizLab_0.1.2.apk](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.2.apk) |
+| Universal APK (Android 7.0+) | [QuizLab_0.1.2.apk](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2.apk) |
 
 > On Android, allow installing apps from unknown sources for your browser or
 > file manager, then open the APK to install.
