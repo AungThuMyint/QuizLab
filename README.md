@@ -4,7 +4,7 @@
 Create or import your own question banks, take timed mock exams, practise in
 training mode, and review detailed results — everything runs on your device.
 
-**Current version: v0.1.0**
+**Current version: v0.1.1**
 
 ---
 
@@ -14,18 +14,22 @@ training mode, and review detailed results — everything runs on your device.
 
 | Build | Download |
 | --- | --- |
-| Installer (recommended) | [QuizLab_0.1.0_x64-setup.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.0_x64-setup.exe) |
-| MSI package | [QuizLab_0.1.0_x64_en-US.msi](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.0_x64_en-US.msi) |
-| Portable (no install) | [QuizLab_0.1.0_x64_portable.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.0_x64_portable.exe) |
+| Installer (recommended) | [QuizLab_0.1.1_x64-setup.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.1_x64-setup.exe) |
+| MSI package | [QuizLab_0.1.1_x64_en-US.msi](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.1_x64_en-US.msi) |
+| Portable (no install) | [QuizLab_0.1.1_x64_portable.exe](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.1_x64_portable.exe) |
 
 ### Android
 
 | Build | Download |
 | --- | --- |
-| Universal APK (Android 7.0+) | [QuizLab_0.1.0.apk](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.0.apk) |
+| Universal APK (Android 7.0+) | [QuizLab_0.1.1.apk](https://github.com/AungThuMyint/QuizLab/releases/latest/download/QuizLab_0.1.1.apk) |
 
 > On Android, allow installing apps from unknown sources for your browser or
 > file manager, then open the APK to install.
+>
+> **Upgrading from v0.1.0:** v0.1.1 is signed with a new Android key, so uninstall
+> the old app first, then install v0.1.1. Your exams are stored on the device and
+> must be exported as a backup before uninstalling and imported again afterwards.
 
 ### Web
 
@@ -93,6 +97,10 @@ Use QuizLab instantly in the browser: **https://quizlab.syscloudmyanmar.com**
 ---
 
 ## Version history
+
+### v0.1.1
+- Removed duplicate “Create Exam / Import” buttons from the empty Exams page
+- Version 0.1.1 builds for Windows, Android and web
 
 ### v0.1.0
 - First public release for Windows, Android and web
