@@ -4,13 +4,15 @@
 Create or import your own question banks, take timed mock exams, practise in
 training mode, and review detailed results — everything runs on your device.
 
+---
+
 ### 📦 Windows (x64)
 
 | Build | Download |
 | --- | --- |
-| 🧩 Installer (recommended) | [QuizLab_0.1.2_x64.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64.exe) |
-| 📦 MSI package | [QuizLab_0.1.2_x64.MSI](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64.MSI) |
-| 🎒 Portable (no install) | [QuizLab_0.1.2_Portable.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_Portable.exe) |
+| 🧩 Installer | [QuizLab_0.1.2_x64.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64.exe) |
+| 📦 MSI Package | [QuizLab_0.1.2_x64.MSI](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_x64.MSI) |
+| 🎒 Portable | [QuizLab_0.1.2_Portable.exe](https://github.com/AungThuMyint/QuizLab/releases/download/v0.1.2/QuizLab_0.1.2_Portable.exe) |
 
 ### 🤖 Android
 
